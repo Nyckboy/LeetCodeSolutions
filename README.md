@@ -83,6 +83,7 @@ Since the GitHub Action updates the README automatically, the remote repo is oft
 | 542 | [01 Matrix](./algorithms/542-01-matrix) | [Go](./algorithms/542-01-matrix/Solution.go) | Medium |
 | 543 | [Diameter Of Binary Tree](./algorithms/543-diameter-of-binary-tree) | [Go](./algorithms/543-diameter-of-binary-tree/Solution.go) | Easy |
 | 704 | [Binary Search](./algorithms/704-binary-search) | [JS](./algorithms/704-binary-search/Solution.js) | Easy |
+| 729 | [My Calendar I](./algorithms/729-my-calendar-i) | [Java](./algorithms/729-my-calendar-i/Solution.java) | Medium |
 | 733 | [Flood Fill](./algorithms/733-flood-fill) | [JS](./algorithms/733-flood-fill/Solution.js) | Easy |
 | 876 | [Middle Of The Linked List](./algorithms/876-middle-of-the-linked-list) | [Go](./algorithms/876-middle-of-the-linked-list/Solution.go) | Easy |
 | 973 | [K Closest Points To Origin](./algorithms/973-k-closest-points-to-origin) | [Go](./algorithms/973-k-closest-points-to-origin/Solution.go) | Medium |
