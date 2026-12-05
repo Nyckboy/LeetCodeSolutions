@@ -82,10 +82,12 @@ Since the GitHub Action updates the README automatically, the remote repo is oft
 | 486 | [Predict The Winner](./algorithms/486-predict-the-winner) | [Go](./algorithms/486-predict-the-winner/Solution.go) | Medium |
 | 542 | [01 Matrix](./algorithms/542-01-matrix) | [Go](./algorithms/542-01-matrix/Solution.go) | Medium |
 | 543 | [Diameter Of Binary Tree](./algorithms/543-diameter-of-binary-tree) | [Go](./algorithms/543-diameter-of-binary-tree/Solution.go) | Easy |
+| 560 | [Subarray Sum Equals K](./algorithms/560-subarray-sum-equals-k) | No Code | Medium |
 | 704 | [Binary Search](./algorithms/704-binary-search) | [JS](./algorithms/704-binary-search/Solution.js) | Easy |
 | 729 | [My Calendar I](./algorithms/729-my-calendar-i) | [Java](./algorithms/729-my-calendar-i/Solution.java) | Medium |
 | 733 | [Flood Fill](./algorithms/733-flood-fill) | [JS](./algorithms/733-flood-fill/Solution.js) | Easy |
 | 876 | [Middle Of The Linked List](./algorithms/876-middle-of-the-linked-list) | [Go](./algorithms/876-middle-of-the-linked-list/Solution.go) | Easy |
+| 930 | [Binary Subarrays With Sum](./algorithms/930-binary-subarrays-with-sum) | No Code | Medium |
 | 973 | [K Closest Points To Origin](./algorithms/973-k-closest-points-to-origin) | [Go](./algorithms/973-k-closest-points-to-origin/Solution.go) | Medium |
 | 1004 | [Max Consecutive Ones Iii](./algorithms/1004-max-consecutive-ones-iii) | [Java](./algorithms/1004-max-consecutive-ones-iii/Solution.java) | Medium |
 | 1200 | [Minimum Absolute Difference](./algorithms/1200-minimum-absolute-difference) | [JS](./algorithms/1200-minimum-absolute-difference/Solution.js) | Easy |
